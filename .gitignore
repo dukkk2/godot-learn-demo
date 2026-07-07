@@ -1,0 +1,27 @@
+# Godot
+.godot/
+*.import
+*.translation
+export_presets.cfg
+
+# C# build output
+.mono/
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.pidb
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# Build output
+*.pck
+publish_test/

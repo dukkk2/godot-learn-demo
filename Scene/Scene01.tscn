@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cys40xl1mbuex"]
+
+[node name="Node2D" type="Node2D" unique_id=361147220]
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1381229972]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HTTPRequest" type="HTTPRequest" parent="TextureButton" unique_id=521047299]
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1747217847]
+offset_right = 40.0
+offset_bottom = 40.0

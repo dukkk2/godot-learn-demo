@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://f8ksf76pwa6b"]
+
+[ext_resource type="Texture2D" uid="uid://1pjafdqdw4px" path="res://Assets/Environments/SunnyLand/Props/house.png" id="1_ec67j"]
+[ext_resource type="Texture2D" uid="uid://b63xaa1igx5jt" path="res://icon.svg" id="2_bbhm1"]
+
+[node name="Scene05ui" type="Control" unique_id=2704190]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1034890249]
+layout_mode = 1
+offset_right = 87.0
+offset_bottom = 108.0
+texture = ExtResource("1_ec67j")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=167995986]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -87.0
+offset_bottom = 108.0
+grow_horizontal = 0
+texture = ExtResource("1_ec67j")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1741872019]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -87.0
+offset_top = -108.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("1_ec67j")
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=454937690]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -109.0
+offset_right = 87.0
+offset_bottom = -1.0
+grow_vertical = 0
+texture = ExtResource("1_ec67j")
+
+[node name="Label" type="Label" parent="." unique_id=504148148]
+layout_mode = 0
+offset_left = 269.0
+offset_top = 111.0
+offset_right = 459.0
+offset_bottom = 323.0
+text = "just learning yyadl.top"
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=981301299]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 288.0
+offset_right = 505.0
+offset_bottom = 328.0
+texture_normal = ExtResource("2_bbhm1")

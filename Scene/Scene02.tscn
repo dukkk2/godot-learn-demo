@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bmhjyxegbia7u"]
+
+[ext_resource type="Texture2D" uid="uid://b63xaa1igx5jt" path="res://icon.svg" id="1_1oqmg"]
+[ext_resource type="Script" uid="uid://btwqmkhiwvcr0" path="res://Scripts/SceneLearn.cs" id="3_1oqmg"]
+[ext_resource type="PackedScene" uid="uid://bs88cu1rxrydi" path="res://Scene/Scene03.tscn" id="4_45juo"]
+[ext_resource type="Script" uid="uid://budoqyr02aup5" path="res://Scripts/NodeLearn.cs" id="4_apm08"]
+
+[node name="Scene02" type="Node2D" unique_id=1144862510]
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=896394231]
+offset_left = 150.0
+offset_top = 6.0
+offset_right = 278.0
+offset_bottom = 134.0
+texture = ExtResource("1_1oqmg")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1101059694]
+offset_right = 128.00002
+offset_bottom = 128.0
+texture = ExtResource("1_1oqmg")
+
+[node name="Input" type="Node2D" parent="." unique_id=1026318395]
+visible = false
+
+[node name="Node2D" type="Node2D" parent="." unique_id=871680621]
+
+[node name="NodeLearn" type="Node2D" parent="." unique_id=1807668992]
+script = ExtResource("4_apm08")
+
+[node name="TextureRect3" type="TextureRect" parent="NodeLearn" unique_id=1427311656]
+offset_left = 142.0
+offset_top = 180.0
+offset_right = 270.0
+offset_bottom = 308.0
+texture = ExtResource("1_1oqmg")
+
+[node name="TextureRect4" type="TextureRect" parent="NodeLearn/TextureRect3" unique_id=1553034181]
+layout_mode = 0
+offset_left = -128.0
+offset_top = -5.0
+offset_bottom = 123.0
+texture = ExtResource("1_1oqmg")
+
+[node name="SceneLearn" type="Node2D" parent="." unique_id=1077644815]
+script = ExtResource("3_1oqmg")
+otherScene = ExtResource("4_45juo")
